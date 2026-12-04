@@ -20,10 +20,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Scope: this license covers the packaging and build code in this repository
-(desktop/, android/, scripts/, tests/, .github/ and the project configuration
-files). It does not cover the game content in web/ (story text, images, audio
-and other game assets), the icon artwork in assets/ and web/icons/, or the
-fonts in web/fonts/. These remain the property of their respective rights
-holders; the fonts are distributed under the SIL Open Font License, see
+The fonts in web/fonts/ are third-party works and are not covered by this
+license; they are distributed under the SIL Open Font License, see
 web/fonts/licenses/.
