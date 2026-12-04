@@ -4,6 +4,7 @@
   "private": true,
   "description": "水位线 · 离线悬疑文字冒险",
   "author": "pink-pig-djw",
+  "license": "MIT",
   "main": "desktop/main.cjs",
   "scripts": {
     "start": "electron .",
