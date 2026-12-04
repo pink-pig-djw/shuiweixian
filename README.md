@@ -60,6 +60,8 @@ gradle :app:assembleDebug :app:assembleRelease :app:lintDebug
 | `scripts/` | 图标生成、预览、适配与测试 |
 | `.github/workflows/` | 自动构建及发布 |
 
-封装遵循 [Electron 安全建议](https://www.electronjs.org/docs/latest/tutorial/security)，Android 通过 [WebViewAssetLoader](https://developer.android.com/reference/androidx/webkit/WebViewAssetLoader) 读取包内资源。## 许可证
+封装遵循 [Electron 安全建议](https://www.electronjs.org/docs/latest/tutorial/security)，Android 通过 [WebViewAssetLoader](https://developer.android.com/reference/androidx/webkit/WebViewAssetLoader) 读取包内资源。
+
+## 许可证
 
 本仓库的全部内容，包括游戏剧情、画面、音效、图标与代码，均以 [MIT 许可证](LICENSE) 发布。唯一的例外是 `web/fonts/` 中的第三方字体，它们按 SIL Open Font License 授权，见 `web/fonts/licenses/`。
